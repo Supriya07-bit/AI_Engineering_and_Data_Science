@@ -1,5 +1,7 @@
 /.idea/
 /.ipynb_checkpoints/
+/__pyache__/
+/.venv/
 /Python Tutorial/.idea/
 /Python Tutorial/.ipynb_checkpoints/
 /Python Tutorial/01_variable/.ipynb_checkpoints/
